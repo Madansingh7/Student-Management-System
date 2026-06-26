@@ -42,6 +42,8 @@ A simple and beginner-friendly **Student Management System** built using **HTML,
 ---
 
 ## 📸 Preview
+🌍 Demo : https://madansingh7.github.io/Student-Management-System/
+
 <img width="768" height="671" alt="image" src="https://github.com/user-attachments/assets/9c8694d5-f46e-4faf-a0dd-b293c7588dcd" />
 
 ---
