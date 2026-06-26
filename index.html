@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <script src="main.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            text-align: center;
+        }
+        .header h1 {
+            background: linear-gradient(90deg, #7F5AF0, #2CB6FF);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .menu h2{
+            background: linear-gradient(90deg, #A78BFA, #67E8F9);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .main {
+            text-align: center;
+            margin-top: 24px;
+         
+        }
+        .menu {
+            display: inline-block;
+            text-align: left;
+        }
+        .menu button {
+            display: inline-block;
+            width: 180px;
+            margin: 8px;
+            padding: 10px;
+            cursor: pointer;
+            
+        }
+        button:hover{
+            transform: translateY(-2px);
+            background-color: aqua;
+            cursor: pointer;
+        }  
+
+        .footer{
+            background-color: lightgray;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1><b>🎓 Student Management System</b></h1>
+    </div>
+    <div class="main">
+        <div class="menu">
+            <h2><b>Menu</b></h2>
+            <table>
+                <tr>
+                    <td>
+                        <button onclick="addStudent()"><b>➕ Add Student</b></button>
+                    </td>
+                    <td>
+                        <button onclick="displayStudent()"><b>📋 Display Students</b></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button onclick="searchStudent()"><b>🔍 Search Student</b></button>    
+                    </td>
+                    <td>
+                        <button onclick="deleteStudent()"><b>❌ Delete Student</b></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button onclick="averageMarks()"><b>📊 Average Marks</b></button>  
+                    </td>
+                    <td>
+                        <button onclick="findTopper()"><b>🏆 Find Topper</b></button>   
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button onclick="exit()"><b>🚪 Exit</b></button>  
+                    </td>
+                    <td>
+                        <button onclick="resetOutput()"><b>🔁 Reset/clear</b></button>  
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <p id="print"></p>
+    <div class="footer" style="text-align: center;">
+        <h6>Student Management System
+Built with HTML • CSS • JavaScript
+Developed by <b>Madan</b><h6>
+    </div>
+</body>
+</html>
