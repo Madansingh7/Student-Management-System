@@ -91,7 +91,7 @@ git clone https://github.com/Madansingh7/Student-Management-System.git
 
 **Madan Singh**
 
-GitHub: https://github.com/your-github-Madansingh7
+GitHub: https://github.com/Madansingh7
 
 ---
 
